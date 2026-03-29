@@ -147,7 +147,7 @@ public class SeleniumOperations {
 	        // Take screenshot
 	        TakesScreenshot ts = (TakesScreenshot) driver;
 	        File srcFile = ts.getScreenshotAs(OutputType.FILE);
-	        File destFile = new File("C:\\Users\\Kavisha\\Desktop\\officeworks_registration.png");
+	        File destFile = new File("C:\\Users\\Kavisha\\Desktop\\second website.png");
 	        FileHandler.copy(srcFile, destFile);
 
 	        System.out.println("Second website screenshot saved successfully!");
